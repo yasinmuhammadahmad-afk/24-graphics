@@ -1,16 +1,19 @@
-import "./App.css";
-import Home from "./Home";
-import AboutUs from "./AboutUs";
+import './App.css'
+
+import Navbar from './components/Navbar'
+import Home from './pages/Home'
+import About from './pages/About'
+import Footer from './components/Footer'
 
 function App() {
   return (
     <>
-      <section id="center">
-        <Home />
-        <AboutUs />
-      </section>
+      <Navbar />
+      <Home />
+      <About />
+      <Footer />
     </>
-  );
+  )
 }
 
-export default App;
+export default App
