@@ -6,7 +6,7 @@ function App() {
   return (
     <>
       <section id="center">
-        {/* <Home /> */}
+        <Home />
         <AboutUs />
       </section>
     </>
