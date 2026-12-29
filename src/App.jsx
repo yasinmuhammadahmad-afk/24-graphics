@@ -1,4 +1,5 @@
 import './App.css'
+import { BrowserRouter, Routes, Route } from 'react-router'
 
 import Navbar from './components/Navbar'
 import Home from './pages/Home'
@@ -7,12 +8,18 @@ import Footer from './components/Footer'
 
 function App() {
   return (
-    <>
+    <BrowserRouter>
+
       <Navbar />
-      <Home />
-      <About />
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+      </Routes>
+
       <Footer />
-    </>
+
+    </BrowserRouter>
   )
 }
 
