@@ -1,3 +1,5 @@
+import { Link } from 'react-router'
+
 function Home() {
   return (
     <section className="home" id="home">
@@ -10,9 +12,9 @@ function Home() {
           creative and professional graphic designs.
         </p>
 
-        <a href="#about" className="btn">
+        <Link to="/about" className="btn">
           Learn More
-        </a>
+        </Link>
       </div>
 
       <div className="services">
